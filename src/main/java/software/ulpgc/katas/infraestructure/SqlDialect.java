@@ -8,11 +8,11 @@ public interface SqlDialect {
 
     String deleteRecord(int id);
 
-    default String readRecords(){
-        return "SELECT * FFROM PEOPLE";
+    default String readRecords() {
+        return "SELECT * FROM PEOPLE";
     }
 
-    default String readRecord(int id){
-        return readRecords() + "WHERE id = " + id;
+    default String readRecord(int id) {
+        return readRecords() + " WHERE ID = " + id;
     }
 }

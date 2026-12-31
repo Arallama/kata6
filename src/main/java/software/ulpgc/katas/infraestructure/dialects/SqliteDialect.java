@@ -15,7 +15,7 @@ public class SqliteDialect implements SqlDialect {
             INSERT INTO PEOPLE (ID, NAME, BIRTHDAY)
             VALUES(?,?,?)
             ON CONFLICT(ID) DO UPDATE SET
-                NAME=exluded.NAME
+                NAME=excluded.NAME,
                 BIRTHDAY=excluded.BIRTHDAY;
             """;
 
