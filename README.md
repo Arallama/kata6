@@ -62,4 +62,4 @@ kata6/
   Proceso: el trabajo y los commits se realizaron directamente en ```master```, y se hizo un push al GitHub de la rama.
 
 6. **Video Explicativo**<br>
-  https://youtu.be/nKi0bjT604Q
+  https://youtu.be/GniPsbyZ-uo
